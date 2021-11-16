@@ -26,7 +26,7 @@ The figures above can be obtained by running the script: [valid_gammatone](https
 
 The filter coeeficients obtained from MOSQITO implementation for the critical band 18 (with centre frequency around 1027 Hz) are given in the table below.
 
-| Coeff  | am & bm  | a'm & b'm (with exp(+j...) |
+| Coeff  | am & bm  | a'm & b'm with exp(+j...) |
 |--------|-------------|--------------------|
 | a0  | 1  | 1 |
 | a1  | -4.86081444  | -4.81695492-0.65150774j  |
