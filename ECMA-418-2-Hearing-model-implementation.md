@@ -14,7 +14,7 @@ The implementation of the auditory filter bank is discussed in section 5.1.3 of 
 
 In blue is the frequency response of the low-pass filter obtained with the real-valued coefficients of Formula (11) and (12) of the standard. 
 
-In orange is the frequency response of the filter obtained with the coefficients of Formula (13) and (14) of the standard (obtained by multiplying the previous coeeficient by a compex exponential exp(-j...) ). According to the standard, this filter is supposed to be band-pass. However, if the coefficient are calculated by multiplying the previous coeeficient by a compex exponential exp(+j...), the band-pass filter in green is obtained. 
+In orange is the frequency response of the filter obtained with the coefficients of Formula (13) and (14) of the standard (obtained by multiplying the previous coeeficient by a compex exponential exp(-j...) ). According to the standard, this filter is supposed to be band-pass. However, if the coefficient are calculated by multiplying the previous coeFficient by a compLex exponential exp(+j...), the band-pass filter in green is obtained. 
 
 ![](https://github.com/Eomys/MoSQITo/blob/master/validations/loudness_ecma/output/validation_auditory_filter.png)
 
