@@ -39,3 +39,7 @@ The filter coefficients obtained from MOSQITO implementation for the critical ba
 | b2  | 7.7689e-09  | 7.4898e-09 + 2.0638e-09j  |
 | b3  | 7.5527e-09  | 6.9467e-09 + 2.9642e-09j |
 | b4  | 6.6749e-10  | 5.7328e-10 + 3.4189E-10j |
+
+Objective for the auditory filter implementation validation:
+- Get the confirmation that there is an error in the standard
+- Obtain the filter coefficient for the filter above from a valid implementation
